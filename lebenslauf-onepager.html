@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Emilijus Imantas Ivaškevičius – Senior Product Engineer</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700&display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 0; }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --mint: #4ED0B0;
+    --mint-dark: #1a8a6e;
+    --mint-10: rgba(78,208,176,0.10);
+    --dark: #222222;
+    --text: #393939;
+    --muted: #6b6b6b;
+    --light: #F2F2F2;
+    --white: #FFFFFF;
+    --border: #E8E8E8;
+  }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: #f0f0f0;
+    color: var(--text);
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .page {
+    width: 210mm;
+    height: 297mm;
+    margin: 0 auto;
+    background: var(--white);
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+  }
+
+  @media screen { .page { box-shadow: 0 2px 30px rgba(0,0,0,0.08); margin: 16px auto; } }
+  @media print { body { background: white; } .todo { background: none !important; outline: none !important; } }
+
+  /* Platzhalter – vor dem Versand ausfüllen oder entfernen */
+  .todo {
+    background: #fff3a8;
+    outline: 1px dashed #d4b100;
+    color: #5a4a00;
+    border-radius: 2px;
+    padding: 0 2px;
+  }
+
+  /* ── HEADER ── */
+  .header {
+    background: #26343a;
+    color: var(--white);
+    padding: 24px 36px 20px;
+    position: relative;
+  }
+
+  .header::after {
+    content: '';
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    height: 3px;
+    background: var(--mint);
+  }
+
+  .header-grid {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+  }
+
+  .header h1 {
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: -0.3px;
+    margin-bottom: 2px;
+  }
+
+  .header .role {
+    font-size: 12px;
+    color: var(--mint);
+    letter-spacing: 0.3px;
+  }
+
+  .header .summary {
+    font-size: 10.5px;
+    color: var(--white);
+    margin-top: 8px;
+    line-height: 1.5;
+  }
+
+  .badges {
+    display: flex;
+    gap: 6px;
+    margin-top: 10px;
+    flex-wrap: wrap;
+  }
+
+  .badge {
+    font-size: 9px;
+    font-weight: 500;
+    padding: 4px 9px;
+    border-radius: 4px;
+    background: var(--light);
+    color: var(--dark);
+  }
+
+  .header-right-col {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex-shrink: 0;
+  }
+
+  .header-photo { text-align: center; margin-bottom: 4px; }
+
+  .header-photo img {
+    width: 88px;
+    height: 88px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center 15%;
+    border: 2px solid rgba(78,208,176,0.4);
+    background: var(--white);
+  }
+
+  .header-contact {
+    font-size: 9.5px;
+    color: var(--white);
+    text-align: center;
+    line-height: 1.45;
+  }
+
+  .header-contact a { color: var(--mint); text-decoration: none; }
+
+  /* ── MAIN ── */
+  .main {
+    display: grid;
+    grid-template-columns: 0.92fr 1.08fr;
+    flex: 1;
+  }
+
+  .col { padding: 28px 26px; }
+  .col-left { border-right: 1px solid var(--border); padding-left: 36px; }
+  .col-right { padding-right: 36px; }
+
+  .main > .col {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+  }
+
+  .section { margin-bottom: 28px; }
+  .section:last-child { margin-bottom: 0; }
+
+  .section-label {
+    font-size: 9px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--mint);
+    margin-bottom: 9px;
+  }
+
+  /* ── TIMELINE ── */
+  .timeline { list-style: none; }
+
+  .timeline li {
+    position: relative;
+    padding-left: 16px;
+    padding-bottom: 14px;
+  }
+
+  .timeline li::before {
+    content: '';
+    position: absolute;
+    left: 0; top: 5px;
+    width: 6px; height: 6px;
+    border-radius: 50%;
+    background: var(--mint);
+  }
+
+  .timeline li::after {
+    content: '';
+    position: absolute;
+    left: 2.5px; top: 13px;
+    width: 1px; bottom: 0;
+    background: var(--border);
+  }
+
+  .timeline li:last-child::after { display: none; }
+  .timeline li:last-child { padding-bottom: 0; }
+
+  .tl-date { font-size: 8.5px; color: var(--muted); font-weight: 500; }
+  .tl-title { font-size: 10.5px; font-weight: 600; color: var(--dark); margin-top: 1px; }
+  .tl-sub { font-size: 9px; color: var(--muted); }
+
+  /* ── MS FOUNDATION ── */
+  .ms-row { display: flex; gap: 8px; }
+
+  .ms-card {
+    flex: 1;
+    padding: 6px 10px;
+    border-radius: 5px;
+    border-left: 3px solid var(--mint);
+    background: var(--mint-10);
+  }
+
+  .ms-card.grey { border-left-color: var(--border); background: var(--light); }
+  .ms-card-title { font-size: 9.5px; font-weight: 600; color: var(--dark); }
+  .ms-card-desc { font-size: 8.5px; color: var(--muted); margin-top: 1px; line-height: 1.4; }
+
+  /* ── CERTS ── */
+  .cert-grid { display: flex; flex-wrap: wrap; gap: 5px; }
+
+  .cert-tag {
+    font-size: 8.5px;
+    font-weight: 500;
+    padding: 3px 8px;
+    border-radius: 4px;
+    background: var(--light);
+    color: var(--text);
+    border: 1px solid var(--border);
+  }
+
+  .cert-tag.primary {
+    background: var(--mint-10);
+    border-color: rgba(78,208,176,0.3);
+    color: var(--mint-dark);
+    font-weight: 600;
+  }
+
+  /* ── SKILLS ── */
+  .skill-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 10px;
+    row-gap: 1px;
+  }
+
+  .skill-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 4px 0;
+    font-size: 9px;
+    color: var(--text);
+  }
+
+  .skill-bar { display: flex; gap: 2px; }
+
+  .skill-bar span {
+    width: 4px; height: 10px;
+    border-radius: 1px;
+    background: var(--border);
+  }
+
+  .skill-bar span.on { background: var(--mint); }
+
+  /* ── KPI TILES ── */
+  .kpi-row {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 6px;
+  }
+
+  .kpi {
+    padding: 7px 8px;
+    border-radius: 5px;
+    background: var(--mint-10);
+    border-left: 3px solid var(--mint);
+  }
+
+  .kpi-value { font-size: 15px; font-weight: 700; color: var(--dark); line-height: 1.2; }
+  .kpi-label { font-size: 8px; color: var(--muted); line-height: 1.35; margin-top: 1px; }
+
+  /* ── PROJECTS ── */
+  .proj {
+    padding: 11px 0;
+    border-bottom: 1px solid var(--light);
+  }
+
+  .proj:first-child { padding-top: 0; }
+  .proj:last-child { border-bottom: none; padding-bottom: 0; }
+
+  .proj-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 8px;
+  }
+
+  .proj-title { font-size: 10.5px; font-weight: 600; color: var(--dark); }
+  .proj-meta { font-size: 8.5px; color: var(--muted); white-space: nowrap; }
+  .proj-role { font-size: 8.5px; color: var(--mint-dark); font-weight: 500; margin-top: 1px; }
+  .proj-desc { font-size: 9px; color: var(--text); line-height: 1.45; margin-top: 2px; }
+  .proj-stack { font-size: 8px; color: var(--muted); margin-top: 2px; }
+
+  /* ── FIT GRID ── */
+  .fit-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+
+  .fit-card {
+    padding: 8px 10px;
+    border: 1px solid var(--border);
+    border-radius: 5px;
+  }
+
+  .fit-card-title { font-size: 9.5px; font-weight: 600; color: var(--dark); }
+  .fit-card-desc { font-size: 8.5px; color: var(--muted); line-height: 1.4; }
+
+  /* ── FOOTER ── */
+  .footer {
+    padding: 9px 36px;
+    background: var(--light);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    font-size: 8.5px;
+    color: var(--muted);
+    border-top: 3px solid var(--mint);
+  }
+
+  .footer-tags { display: flex; gap: 3px; flex-wrap: nowrap; justify-content: flex-end; }
+
+  .language-switch {
+    display: flex;
+    align-items: center;
+    gap: 3px;
+    white-space: nowrap;
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    border: 0;
+  }
+
+  .language-switch button {
+    border: 1px solid var(--border);
+    border-radius: 3px;
+    padding: 3px 6px;
+    background: var(--white);
+    color: var(--muted);
+    font: inherit;
+    font-size: 8px;
+    cursor: pointer;
+  }
+
+  .language-switch button[aria-pressed="true"] {
+    background: var(--dark);
+    border-color: var(--dark);
+    color: var(--white);
+  }
+
+  .footer-tag {
+    padding: 2px 5px;
+    white-space: nowrap;
+    border-radius: 3px;
+    background: var(--white);
+    border: 1px solid var(--border);
+    font-size: 8px;
+  }
+
+  .visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+  }
+
+  .lang-list { font-size: 7.5px; white-space: nowrap; }
+  .lang-list strong { color: var(--dark); font-weight: 600; }
+</style>
+<style>
+  .header-right-col { min-width: 150px; }
+  .header-contact { overflow-wrap:anywhere; }
+  .main { grid-template-columns: .94fr 1.06fr; }
+  .col { padding-top: 20px; padding-bottom: 16px; }
+  .section { margin-bottom: 28px; }
+  .timeline li { padding-bottom: 10px; }
+  .section-label { font-size: 9.5px; }
+  .tl-date { font-size: 9px; }
+  .tl-title { font-size: 11px; }
+  .tl-sub { font-size: 9.5px; line-height: 1.55; }
+  .skill-row { font-size: 9px; }
+  .kpi-row { grid-template-columns: repeat(2, 1fr); }
+  .kpi { padding: 6px 8px; }
+  .kpi-value { font-size: 16px; }
+  .proj { padding: 7px 0; }
+  .proj-title { font-size: 11px; }
+  .proj-desc { font-size: 9.5px; line-height: 1.5; }
+  .fit-grid { gap: 6px; }
+  .fit-card { padding: 7px 8px; }
+  .fit-card-desc { font-size: 9.5px; line-height: 1.5; }
+  .footer { padding-top: 7px; padding-bottom: 7px; }
+  .footer-tags { display:none; }
+  @media print {
+    html, body { width:210mm; height:297mm; }
+    .page { margin:0; box-shadow:none; }
+    .language-switch { display:none; }
+  }
+</style>
+
+</head>
+<body>
+<div class="page">
+  <div class="header">
+    <div class="header-grid">
+      <div>
+        <h1>Emilijus Imantas Ivaškevičius</h1>
+        <div class="role"><span data-i18n="role">Senior Product Engineer</span><br><span>React · React Native · TypeScript · Product Engineering</span></div>
+        <div class="summary" data-i18n="summary">
+          Ich bringe Produktideen als Web- und Mobile-Features in den produktiven Einsatz – von
+          Energiemanagement und E-Mobilität bis zu datenintensiven Dashboards. Dabei verbinde ich
+          Produktorientierung mit messbarer Performance und technischem Ownership.
+        </div>
+        <div class="badges">
+          <span class="badge">Product Engineering</span>
+          <span class="badge">Developer Experience</span>
+          <span class="badge">React &amp; React Native</span>
+          <span class="badge" data-i18n="degreeBadge">B.Sc. Informatik</span>
+        </div>
+      </div>
+      <div class="header-right-col">
+        <div class="header-photo"><img src="profile-photo.png" alt="Profilfoto von Emilijus Imantas Ivaškevičius" data-i18n-alt="photoAlt"></div>
+        <div class="header-contact">
+          <a href="mailto:[REDACTED_EMAIL]">[REDACTED_EMAIL]</a><br>
+          <a href="tel:[REDACTED_PHONE]">+49 15782 7777 88</a><br>
+          <a href="http://linkedin.com/in/desrius" data-i18n="linkedin">linkedin.com/in/desrius</a><br>
+          [REDACTED_LOCATION] · Deutschland
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="main">
+    <div class="col col-left">
+      <div class="section">
+        <div class="section-label" data-i18n="career">Beruflicher Werdegang</div>
+        <ul class="timeline">
+          <li>
+            <div class="tl-date"><span>07/2025 – </span><span data-i18n="today">heute</span></div>
+            <div class="tl-title">HagerEnergy GmbH (E3/DC)</div>
+            <div class="tl-sub">Senior Product Engineer</div>
+          </li>
+          <li>
+            <div class="tl-date">05/2023 – 07/2025</div>
+            <div class="tl-title">HagerEnergy GmbH (E3/DC)</div>
+            <div class="tl-sub">Frontend Lead Developer &amp; Team Lead</div>
+          </li>
+          <li>
+            <div class="tl-date">04/2020 – 05/2023</div>
+            <div class="tl-title">HagerEnergy GmbH (E3/DC)</div>
+            <div class="tl-sub">Frontend Developer</div>
+          </li>
+          <li>
+            <div class="tl-date">11/2018 – 04/2020</div>
+            <div class="tl-title">Mittwald CM Service GmbH &amp; Co. KG</div>
+            <div class="tl-sub">Full-Stack Developer</div>
+          </li>
+          <li>
+            <div class="tl-date">02/2018 – 11/2018</div>
+            <div class="tl-title">ip.labs &amp; Mittwald</div>
+            <div class="tl-sub" data-i18n="internships">Praktika · Softwareentwicklung</div>
+          </li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <div class="section-label" data-i18n="skillsHeading">Technologien &amp; Kompetenzen</div>
+        <div class="skill-list">
+          <div class="skill-row">React <div class="skill-bar"><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span></div></div>
+          <div class="skill-row">TypeScript <div class="skill-bar"><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span></div></div>
+          <div class="skill-row"><span data-i18n="frontendArchitecture">Frontend-Architektur</span><div class="skill-bar"><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span></span></div></div>
+          <div class="skill-row">React Native <div class="skill-bar"><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span></span></div></div>
+          <div class="skill-row">Performance <div class="skill-bar"><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span></span></div></div>
+          <div class="skill-row">Node.js <div class="skill-bar"><span class="on"></span><span class="on"></span><span class="on"></span><span></span><span></span></div></div>
+          <div class="skill-row">Playwright <div class="skill-bar"><span class="on"></span><span class="on"></span><span class="on"></span><span></span><span></span></div></div>
+          <div class="skill-row">CI/CD &amp; GitLab <div class="skill-bar"><span class="on"></span><span class="on"></span><span class="on"></span><span></span><span></span></div></div>
+          <div class="skill-row">Storybook <div class="skill-bar"><span class="on"></span><span class="on"></span><span class="on"></span><span></span><span></span></div></div>
+          <div class="skill-row"><span data-i18n="buildTooling">Build-Tooling</span><div class="skill-bar"><span class="on"></span><span class="on"></span><span class="on"></span><span></span><span></span></div></div>
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="section-label" data-i18n="education">Ausbildung</div>
+        <div class="tl-date">10/2015 – 11/2018</div>
+        <div class="tl-title" data-i18n="degree">B.Sc. Informatik · Hochschule Bonn-Rhein-Sieg</div>
+        <div class="tl-sub" data-i18n="degreeDetails">Vertiefung Medieninformatik · Abschlussnote 1,5</div>
+        <div class="tl-date" style="margin-top:8px">10/2011 – 09/2014</div>
+        <div class="tl-title" data-i18n="theology">Theologische Ausbildung · Bibelseminar Bonn</div>
+      </div>
+
+      <div class="section">
+        <div class="section-label" data-i18n="privateProjects">Private Projekte &amp; Interessen</div>
+        <div class="tl-sub" data-i18n="privateProjectList">Fußball-Trainings-App · Web-App für eine Jungschar-Gruppe · Websites für Gemeinden und soziale Einrichtungen · selbstbalancierender Raspberry-Pi-Roboter</div>
+        <div class="tl-sub" style="margin-top:4px" data-i18n="interests">Gitarre, Band und Chor · langjähriges ehrenamtliches Engagement in der Kinder- und Jugendarbeit</div>
+      </div>
+    </div>
+
+    <div class="col col-right">
+      <div class="section">
+        <div class="section-label" data-i18n="impact">Wirkung im Unternehmen</div>
+        <div class="fit-grid">
+          <div class="fit-card">
+            <div class="fit-card-title">Developer Experience</div>
+            <div class="fit-card-desc" data-i18n="developerExperience">Migration von JavaScript/CRA zu TypeScript und Rsbuild: bis zu 10× schnellere Builds und App-Starts; zusätzlich Rust-basierte Linter und Formatter eingeführt.</div>
+          </div>
+          <div class="fit-card">
+            <div class="fit-card-title" data-i18n="collaboration">Zusammenarbeit &amp; Enablement</div>
+            <div class="fit-card-desc" data-i18n="collaborationDetails">Abstimmung zwischen drei internen und drei externen Scrum-Teams; Unterstützung externer Entwickler, Wissensaustausch und Förderung einer wertschätzenden Zusammenarbeit.</div>
+          </div>
+          <div class="fit-card">
+            <div class="fit-card-title" data-i18n="productPerformance">Produktperformance</div>
+            <div class="fit-card-desc" data-i18n="productPerformanceDetails">Redux-Verarbeitung großer Energiedatensätze in Energie-Charts optimiert – rund 4× schneller; bedarfsgerechtes Laden der Daten für datenintensive Dashboards.</div>
+          </div>
+          <div class="fit-card">
+            <div class="fit-card-title" data-i18n="technicalResponsibility">Technische Verantwortung</div>
+            <div class="fit-card-desc" data-i18n="technicalResponsibilityDetails">Mentoring und Code Reviews; technische Entscheidungen in Abstimmung mit Produktmanagement, Architektur sowie internen und externen Entwicklern.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="section-label" data-i18n="selectedProducts">Ausgewählte Produkte &amp; MVPs</div>
+        <div class="proj">
+          <div class="proj-head"><div class="proj-title" data-i18n="vehicleIntegrationTitle">iOS- und Android-App · Vehicle Integration</div></div>
+          <div class="proj-desc" data-i18n="vehicleIntegration">Elektroautos mit der App verbinden und Ladevorgänge konfigurieren.</div>
+        </div>
+        <div class="proj">
+          <div class="proj-head"><div class="proj-title" data-i18n="energyChartsTitle">Energie-Charts</div></div>
+          <div class="proj-desc" data-i18n="energyCharts">Von mir initiiert und als MVP umgesetzt; anschließend gemeinsam mit weiteren Entwicklern ausgebaut. Die Charts laden nur die für die jeweilige Auswertung benötigten Energiedaten.</div>
+        </div>
+        <div class="proj">
+          <div class="proj-head"><div class="proj-title">Direct Messaging</div></div>
+          <div class="proj-desc" data-i18n="directMessaging">Von mir initiiert und als MVP umgesetzt; anschließend gemeinsam mit weiteren Entwicklern ausgebaut. Ermöglicht direkte Echtzeitkommunikation über WebSockets.</div>
+        </div>
+        <div class="proj">
+          <div class="proj-head"><div class="proj-title" data-i18n="internalToolsTitle">Interne Produktivitäts-Tools</div></div>
+          <div class="proj-desc" data-i18n="internalTools">MVPs für ein eigenes CRM, ein Übersetzungstool und eine Swagger-Alternative initiiert und umgesetzt; anschließend im Team weiterentwickelt.</div>
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="section-label" data-i18n="furtherExperience">Weitere Erfahrung</div>
+        <div class="proj">
+          <div class="proj-head"><div class="proj-title" data-i18n="energyManagement">Energiemanagement &amp; Partner-Workflows</div><div class="proj-meta">E3/DC</div></div>
+          <div class="proj-desc" data-i18n="energyManagementDetails">Web- und Mobile-Funktionen für Installationskonfiguration, Laden von Elektroautos und Partnerprozesse; ergänzt um Produktdokumentation und Garantieinformationen.</div>
+        </div>
+        <div class="proj">
+          <div class="proj-head"><div class="proj-title" data-i18n="customerPortal">Kundenportal &amp; Full-Stack-Services</div><div class="proj-meta">Mittwald · 2018–2020</div></div>
+          <div class="proj-desc" data-i18n="customerPortalDetails">Weiterentwicklung des Kundenportals sowie von Inbetriebnahme- und Zahlungsdiensten mit Node.js, TypeScript, React und Angular.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <div class="lang-list">
+      <strong data-i18n="languagesLabel">Sprachen:</strong> <span data-i18n="languages">Deutsch C1 · Englisch B2 · Litauisch (Muttersprache)</span>
+    </div>
+    <fieldset class="language-switch">
+      <legend class="visually-hidden" data-i18n="languageSwitchLabel">Sprache wählen</legend>
+      <button type="button" data-locale="de" aria-pressed="true" aria-label="Auf Deutsch umschalten">DE</button>
+      <button type="button" data-locale="en" aria-pressed="false" aria-label="Switch to English">EN</button>
+    </fieldset>
+    <div class="footer-tags">
+      <span class="footer-tag">Energy Tech</span>
+      <span class="footer-tag">Web &amp; Mobile</span>
+      <span class="footer-tag">Product Engineering</span>
+    </div>
+  </div>
+</div>
+<script>
+  const translations = {
+    de: {
+      pageTitle: 'Emilijus Imantas Ivaškevičius – Senior Product Engineer',
+      role: 'Senior Product Engineer',
+      summary: 'Ich bringe Produktideen als Web- und Mobile-Features in den produktiven Einsatz – von Energiemanagement und E-Mobilität bis zu datenintensiven Dashboards. Dabei verbinde ich Produktorientierung mit messbarer Performance und technischem Ownership.',
+      degreeBadge: 'B.Sc. Informatik', linkedin: 'linkedin.com/in/desrius', photoAlt: 'Profilfoto von Emilijus Imantas Ivaškevičius', career: 'Beruflicher Werdegang', today: 'heute',
+      internships: 'Praktika · Softwareentwicklung', skillsHeading: 'Technologien & Kompetenzen',
+      frontendArchitecture: 'Frontend-Architektur', buildTooling: 'Build-Tooling',
+      education: 'Ausbildung', degree: 'B.Sc. Informatik · Hochschule Bonn-Rhein-Sieg',
+      degreeDetails: 'Vertiefung Medieninformatik · Abschlussnote 1,5', theology: 'Theologische Ausbildung · Bibelseminar Bonn',
+      privateProjects: 'Private Projekte & Interessen',
+      privateProjectList: 'Fußball-Trainings-App · Web-App für eine Jungschar-Gruppe · Websites für Gemeinden und soziale Einrichtungen · selbstbalancierender Raspberry-Pi-Roboter',
+      interests: 'Gitarre, Band und Chor · langjähriges ehrenamtliches Engagement in der Kinder- und Jugendarbeit',
+      impact: 'Wirkung im Unternehmen',
+      developerExperience: 'Migration von JavaScript/CRA zu TypeScript und Rsbuild: bis zu 10× schnellere Builds und App-Starts; zusätzlich Rust-basierte Linter und Formatter eingeführt.',
+      collaboration: 'Zusammenarbeit & Enablement',
+      collaborationDetails: 'Abstimmung zwischen drei internen und drei externen Scrum-Teams; Unterstützung externer Entwickler, Wissensaustausch und Förderung einer wertschätzenden Zusammenarbeit.',
+      productPerformance: 'Produktperformance',
+      productPerformanceDetails: 'Redux-Verarbeitung großer Energiedatensätze in Energie-Charts optimiert – rund 4× schneller; bedarfsgerechtes Laden der Daten für datenintensive Dashboards.',
+      technicalResponsibility: 'Technische Verantwortung',
+      technicalResponsibilityDetails: 'Mentoring und Code Reviews; technische Entscheidungen in Abstimmung mit Produktmanagement, Architektur sowie internen und externen Entwicklern.',
+      selectedProducts: 'Ausgewählte Produkte & MVPs', vehicleIntegrationTitle: 'iOS- und Android-App · Vehicle Integration',
+      energyChartsTitle: 'Energie-Charts', internalToolsTitle: 'Interne Produktivitäts-Tools',
+      vehicleIntegration: 'Elektroautos mit der App verbinden und Ladevorgänge konfigurieren.',
+      energyCharts: 'Von mir initiiert und als MVP umgesetzt. Anschließend stiegen weitere Entwickler ein und bauten das Produkt im Team weiter aus. Die Charts laden nur die für die jeweilige Auswertung benötigten Energiedaten.',
+      directMessaging: 'Von mir initiiert und als MVP umgesetzt. Anschließend stiegen weitere Entwickler ein und entwickelten das Produkt im Team weiter. Es ermöglicht direkte Echtzeitkommunikation über WebSockets.',
+      internalTools: 'Die MVPs für ein eigenes CRM, ein Übersetzungstool und eine Swagger-Alternative habe ich initiiert und umgesetzt. Anschließend stiegen weitere Entwickler ein und entwickelten die Tools im Team weiter.',
+      furtherExperience: 'Weitere Erfahrung',
+      energyManagement: 'Energiemanagement & Partner-Workflows',
+      energyManagementDetails: 'Web- und App-Funktionen rund um Installationskonfiguration, Elektroauto-Laden und Partnerprozesse sowie Produktdokumentation und Garantieinformationen.',
+      customerPortal: 'Kundenportal & Full-Stack-Services',
+      customerPortalDetails: 'Weiterentwicklung des Kundenportals sowie von Inbetriebnahme- und Zahlungsdiensten mit Node.js, TypeScript, React und Angular.',
+      languagesLabel: 'Sprachen:', languages: 'Deutsch C1 · Englisch B2 · Litauisch (Muttersprache)',
+      languageSwitchLabel: 'Sprache wählen'
+    },
+    en: {
+      pageTitle: 'Emilijus Imantas Ivaškevičius – Senior Product Engineer',
+      role: 'Senior Product Engineer',
+      summary: 'I take product ideas from initial implementation to production across web and mobile—from energy management and e-mobility to data-intensive dashboards. I combine product thinking with measurable performance gains and strong technical ownership.',
+      degreeBadge: 'B.Sc. Computer Science', linkedin: 'linkedin.com/in/desrius', photoAlt: 'Profile photo of Emilijus Imantas Ivaškevičius', career: 'Professional experience', today: 'present',
+      internships: 'Internships · Software development', skillsHeading: 'Technologies & skills',
+      frontendArchitecture: 'Frontend architecture', buildTooling: 'Build tooling',
+      education: 'Education', degree: 'B.Sc. Computer Science · Hochschule Bonn-Rhein-Sieg',
+      degreeDetails: 'Specialization in Media Informatics · Final grade: 1.5 (German scale)',
+      theology: 'Theological studies · Bibelseminar Bonn',
+      privateProjects: 'Personal projects & interests',
+      privateProjectList: 'Football training app · Web app for a youth group · Websites for churches and social organizations · Self-balancing Raspberry Pi robot',
+      interests: 'Guitar, band and choir · Many years of volunteering in children’s and youth work',
+      impact: 'Impact at work',
+      developerExperience: 'Migrated from JavaScript/CRA to TypeScript and Rsbuild, making builds and app startup up to 10× faster; also introduced Rust-based linters and formatters.',
+      collaboration: 'Collaboration & enablement',
+      collaborationDetails: 'Coordinated work across three in-house and three external Scrum teams; supported external developers, shared knowledge, and encouraged a respectful team culture.',
+      productPerformance: 'Product performance',
+      productPerformanceDetails: 'Optimized Redux processing of large energy-chart datasets, improving performance by around 4×; enabled data-intensive dashboards to load only the data they need.',
+      technicalResponsibility: 'Technical leadership',
+      technicalResponsibilityDetails: 'Mentored developers and conducted code reviews; aligned technical decisions with product management, architecture, and in-house and external developers.',
+      selectedProducts: 'Selected products & MVPs', vehicleIntegrationTitle: 'iOS and Android app · Vehicle Integration',
+      energyChartsTitle: 'Energy charts', internalToolsTitle: 'Internal productivity tools',
+      vehicleIntegration: 'Connect electric vehicles to the app and configure charging sessions.',
+      energyCharts: 'I initiated the project and built its MVP. Other developers then joined and expanded it as a team. The charts load only the energy data needed for each view.',
+      directMessaging: 'I initiated the project and built its MVP. Other developers then joined and developed it further as a team. It enables direct, real-time communication over WebSockets.',
+      internalTools: 'I initiated and built MVPs for an in-house CRM, a translation tool, and a Swagger alternative. Other developers later joined and continued developing the tools as a team.',
+      furtherExperience: 'Additional experience',
+      energyManagement: 'Energy management & partner workflows',
+      energyManagementDetails: 'Web and app features for installation setup, EV charging, and partner workflows, plus product documentation and warranty information.',
+      customerPortal: 'Customer portal & full-stack services',
+      customerPortalDetails: 'Enhanced the customer portal and built provisioning and payment services with Node.js, TypeScript, React, and Angular.',
+      languagesLabel: 'Languages:', languages: 'German C1 · English B2 · Lithuanian (native)',
+      languageSwitchLabel: 'Choose language'
+    }
+  };
+
+  function setLanguage(language) {
+    const copy = translations[language];
+    document.documentElement.lang = language;
+    document.title = copy.pageTitle;
+    document.querySelectorAll('[data-i18n]').forEach((element) => {
+      element.textContent = copy[element.dataset.i18n];
+    });
+    document.querySelectorAll('[data-i18n-alt]').forEach((element) => {
+      element.setAttribute('alt', copy[element.dataset.i18nAlt]);
+    });
+    document.querySelectorAll('[data-locale]').forEach((button) => {
+      button.setAttribute('aria-pressed', String(button.dataset.locale === language));
+    });
+  }
+
+  document.querySelectorAll('[data-locale]').forEach((button) => {
+    button.addEventListener('click', () => setLanguage(button.dataset.locale));
+  });
+  setLanguage('de');
+</script>
+</body>
+</html>

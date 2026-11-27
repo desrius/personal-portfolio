@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f5f4ef">
-  <meta name="description" content="A personal portfolio concept showcasing Emilijus Ivaškevičius's product engineering experience. This is a mockup, not a live business offer.">
+  <meta name="description" content="A personal portfolio concept showcasing Emilijus Imantas Ivaškevičius's product engineering experience. This is a mockup, not a live business offer.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://imantas.de/">
   <meta property="og:title" content="Imantas — Product Engineering Portfolio Concept">
@@ -31,15 +31,16 @@
   <style>
     :root {
       color-scheme: light;
-      --paper: #f5f4ef;
-      --surface: #fffefa;
-      --ink: #1d2928;
-      --muted: #64716d;
-      --line: #dedfd7;
-      --green: #53766b;
-      --green-dark: #36594e;
-      --lime: #d7ed9f;
-      --night: #1b2927;
+      --paper: #faf6ef;
+      --surface: #fffdf8;
+      --ink: #2d3029;
+      --muted: #716e64;
+      --line: #e6dfd2;
+      --green: #637b5d;
+      --green-dark: #465b46;
+      --lime: #ead7aa;
+      --night: #33443b;
+      --clay: #b87958;
       --serif: Georgia, "Times New Roman", serif;
       --sans: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
       --max: 1160px;
@@ -73,8 +74,8 @@
       position: sticky;
       z-index: 10;
       top: 0;
-      border-bottom: 1px solid rgb(29 41 40 / 8%);
-      background: rgb(245 244 239 / 92%);
+      border-bottom: 1px solid rgb(45 48 41 / 8%);
+      background: rgb(250 246 239 / 94%);
       backdrop-filter: blur(14px);
     }
     .nav {
@@ -114,9 +115,9 @@
     .concept-banner {
       margin-top: 24px;
       padding: 12px 16px;
-      border-left: 3px solid var(--green);
-      background: #e9ebe3;
-      color: #43544d;
+      border-left: 3px solid var(--clay);
+      background: #f1e8dc;
+      color: #5b584e;
       font-size: 12px;
       line-height: 1.55;
     }
@@ -160,7 +161,7 @@
     .hero-copy {
       max-width: 570px;
       margin-bottom: 31px;
-      color: #53615d;
+      color: #625f56;
       font-size: clamp(16px, 1.65vw, 19px);
       line-height: 1.75;
     }
@@ -185,7 +186,7 @@
     .button.secondary { background: transparent; color: var(--ink); }
     .button.secondary:hover { background: rgb(29 41 40 / 5%); }
     .arrow { font-size: 17px; line-height: 1; }
-    .hero-note { margin: 18px 0 0; color: var(--muted); font-size: 12px; }
+    .hero-note { margin: 18px 0 0; color: var(--green-dark); font-size: 12px; }
     .portrait-wrap { position: relative; max-width: 420px; margin-left: auto; }
     .portrait-frame {
       position: relative;
@@ -205,21 +206,19 @@
       height: 100%;
       object-fit: cover;
       object-position: center 31%;
-      mix-blend-mode: luminosity;
-      opacity: .88;
+      opacity: 1;
     }
     .portrait-caption {
-      position: absolute;
-      right: -25px;
-      bottom: 25px;
-      width: min(230px, 72%);
+      position: relative;
+      width: min(260px, calc(100% - 24px));
+      margin: 12px 0 0 auto;
       padding: 18px 19px;
       background: var(--lime);
       color: var(--ink);
-      box-shadow: 0 14px 40px rgb(21 34 31 / 14%);
+      box-shadow: 0 8px 22px rgb(56 47 34 / 10%);
     }
     .portrait-caption strong { display: block; font-size: 13px; }
-    .portrait-caption span { display: block; margin-top: 3px; color: #526357; font-size: 11px; }
+    .portrait-caption span { display: block; margin-top: 3px; color: #5f604f; font-size: 11px; }
     .portrait-index {
       position: absolute;
       top: 17px;
@@ -286,13 +285,13 @@
     }
     .work-number { padding-top: 4px; color: var(--lime); font: 15px var(--serif); }
     .work-item h3 { margin-bottom: 0; font: 400 25px/1.25 var(--serif); }
-    .work-copy p { margin-bottom: 9px; color: #c6cfca; font-size: 13px; }
+    .work-copy p { margin-bottom: 9px; color: #e2ded3; font-size: 13px; }
     .work-copy p:last-child { margin-bottom: 0; }
     .work-result { color: var(--lime) !important; font-size: 12px !important; font-weight: 650; }
     .work-arrow { color: var(--lime); font-size: 21px; text-align: right; }
-    .work-footnote { margin: 18px 0 0; color: #aebbb4; font-size: 11px; }
+    .work-footnote { margin: 18px 0 0; color: #d0cbbb; font-size: 11px; }
 
-    .engagements { background: #e9ebe3; }
+    .engagements { background: #f0eadf; }
     .engagement-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 15px; }
     .engagement {
       display: flex;
@@ -345,7 +344,6 @@
       .hero { padding: 62px 0 66px; }
       .hero-grid { grid-template-columns: minmax(0, 1.1fr) minmax(250px, .75fr); gap: 32px; }
       h1 { font-size: clamp(50px, 8vw, 72px); }
-      .portrait-caption { right: -10px; }
       .section { padding: 78px 0; }
       .work-item { grid-template-columns: 42px minmax(150px, .7fr) minmax(230px, 1fr) 25px; gap: 16px; }
       .engagement { padding: 20px; }
@@ -375,7 +373,6 @@
       .hero-copy { max-width: 540px; font-size: 16px; }
       .portrait-wrap { width: min(78%, 360px); margin: 0 auto 15px; }
       .portrait-frame { aspect-ratio: 1.05; }
-      .portrait-caption { right: -18px; bottom: -13px; }
       .proof-strip { grid-template-columns: 1fr; }
       .proof-item, .proof-item + .proof-item { display: flex; align-items: baseline; gap: 13px; padding: 13px 0; border-left: 0; }
       .proof-item + .proof-item { border-top: 1px solid var(--line); }
@@ -435,7 +432,7 @@
   </header>
 
   <main id="main">
-    <aside class="concept-banner wrap" role="note" data-en="Portfolio concept / mockup — not a live business. The services and packages shown are illustrative only; no services are currently offered through this page." data-de="Portfolio-Konzept / Mockup – kein aktives Unternehmen. Die dargestellten Leistungen und Pakete dienen nur als Beispiel; über diese Seite werden derzeit keine Leistungen angeboten.">Portfolio concept / mockup — not a live business. The services and packages shown are illustrative only; no services are currently offered through this page.</aside>
+    <aside class="concept-banner wrap" role="note" data-en="Website concept preview: a personal portfolio exploring a future consulting practice. Service examples are illustrative, not current offers." data-de="Vorschau eines Website-Konzepts: ein persönliches Portfolio mit einer möglichen zukünftigen Beratung. Die Leistungsbeispiele sind illustrativ und keine aktuellen Angebote.">Website concept preview: a personal portfolio exploring a future consulting practice. Service examples are illustrative, not current offers.</aside>
     <section class="hero wrap" id="top">
       <div class="hero-grid">
         <div>
@@ -446,16 +443,16 @@
             <a class="button" href="#services"><span data-en="Explore sample services" data-de="Beispiel-Leistungen ansehen">Explore sample services</span><span class="arrow" aria-hidden="true">↓</span></a>
             <a class="button secondary" href="#work"><span data-en="Explore selected work" data-de="Ausgewählte Arbeit ansehen">Explore selected work</span><span class="arrow" aria-hidden="true">↓</span></a>
           </div>
-          <p class="hero-note" data-en="Design mockup only — not a live service or offer." data-de="Nur ein Design-Mockup – kein aktives Angebot.">Design mockup only — not a live service or offer.</p>
+          <p class="hero-note" data-en="A concept shaped around real product experience." data-de="Ein Konzept, geprägt von echter Produkterfahrung.">A concept shaped around real product experience.</p>
         </div>
         <div class="portrait-wrap">
           <div class="portrait-frame">
-            <img src="/profile-photo.png" alt="Portrait of Emilijus Ivaškevičius" data-alt-en="Portrait of Emilijus Ivaškevičius" data-alt-de="Porträt von Emilijus Ivaškevičius" width="800" height="800">
+            <img src="/profile-photo.png" alt="Portrait of Emilijus Imantas Ivaškevičius" data-alt-en="Portrait of Emilijus Imantas Ivaškevičius" data-alt-de="Porträt von Emilijus Imantas Ivaškevičius" width="800" height="800">
             <span class="portrait-index" aria-hidden="true">PRODUCT ENGINEERING · 01</span>
           </div>
           <div class="portrait-caption">
-            <strong data-en="Independent by nature." data-de="Unabhängig im Denken.">Independent by nature.</strong>
-            <span data-en="Product-minded by experience." data-de="Produktorientiert aus Erfahrung.">Product-minded by experience.</span>
+            <strong data-en="Product engineer." data-de="Product Engineer.">Product engineer.</strong>
+            <span data-en="Thoughtful ideas, made useful." data-de="Durchdachte Ideen, sinnvoll umgesetzt.">Thoughtful ideas, made useful.</span>
           </div>
         </div>
       </div>
@@ -471,7 +468,7 @@
         <div class="section-heading">
           <p class="section-kicker" data-en="01 — Illustrative services" data-de="01 — Beispiel-Leistungen">01 — Illustrative services</p>
           <h2 data-en="Good engineering moves the product forward." data-de="Gute Entwicklung bringt Produkte voran.">Good engineering moves the product forward.</h2>
-          <p data-en="These example descriptions show how a future service offering could be presented. They are illustrative only; no services are currently offered." data-de="Diese Beispieltexte zeigen, wie ein zukünftiges Angebot aussehen könnte. Sie dienen nur zur Veranschaulichung; derzeit werden keine Leistungen angeboten.">These example descriptions show how a future service offering could be presented. They are illustrative only; no services are currently offered.</p>
+          <p data-en="Example descriptions showing how product engineering could be presented as a future practice. Included here to illustrate the concept." data-de="Beispieltexte, die zeigen, wie Product Engineering als zukünftiges Angebot präsentiert werden könnte. Sie veranschaulichen dieses Konzept.">Example descriptions showing how product engineering could be presented as a future practice. Included here to illustrate the concept.</p>
         </div>
         <div class="service-grid">
           <article class="service">
@@ -556,7 +553,7 @@
         <div class="section-heading">
           <p class="section-kicker" data-en="03 — Example engagement concepts" data-de="03 — Beispielhafte Zusammenarbeitsmodelle">03 — Example engagement concepts</p>
           <h2 data-en="Clear scope. Useful outcomes." data-de="Klarer Umfang. Sinnvolle Ergebnisse.">Clear scope. Useful outcomes.</h2>
-          <p data-en="Illustrative examples for this portfolio mockup only; they are not current offers." data-de="Nur beispielhafte Inhalte für dieses Portfolio-Mockup; es handelt sich nicht um aktuelle Angebote.">Illustrative examples for this portfolio mockup only; they are not current offers.</p>
+          <p data-en="A few example formats for focused, useful work in a future practice." data-de="Einige beispielhafte Formate für fokussierte, sinnvolle Arbeit in einer möglichen zukünftigen Beratung.">A few example formats for focused, useful work in a future practice.</p>
         </div>
         <div class="engagement-grid">
           <article class="engagement">
@@ -590,7 +587,7 @@
             </ul>
           </article>
         </div>
-        <p class="engagement-note" data-en="All examples on this page are conceptual; no client work is being offered or accepted here." data-de="Alle Beispiele auf dieser Seite sind konzeptionell; hier werden keine Kundenaufträge angeboten oder angenommen.">All examples on this page are conceptual; no client work is being offered or accepted here.</p>
+        <p class="engagement-note" data-en="Example packages for a future independent practice, shaped around clear and useful outcomes." data-de="Beispielpakete für eine mögliche zukünftige Beratung – mit klarem Fokus auf sinnvolle Ergebnisse.">Example packages for a future independent practice, shaped around clear and useful outcomes.</p>
       </div>
     </section>
 
@@ -620,8 +617,8 @@
       <div class="wrap contact-grid">
         <div>
           <p class="section-kicker" data-en="05 — About this page" data-de="05 — Über diese Seite">05 — About this page</p>
-          <h2 data-en="A concept, not a live business." data-de="Ein Konzept, kein aktives Unternehmen.">A concept, not a live business.</h2>
-          <p data-en="This is a personal website mockup. Service descriptions and engagement examples are illustrative only; no services are currently offered, and this page is not accepting client enquiries." data-de="Dies ist ein persönliches Website-Mockup. Leistungsbeschreibungen und Zusammenarbeitsbeispiele dienen nur der Veranschaulichung; es werden derzeit keine Leistungen angeboten und keine Kundenanfragen angenommen.">This is a personal website mockup. Service descriptions and engagement examples are illustrative only; no services are currently offered, and this page is not accepting client enquiries.</p>
+          <h2 data-en="A personal site with room to grow." data-de="Eine persönliche Website, die mitwachsen kann.">A personal site with room to grow.</h2>
+          <p data-en="This portfolio concept brings together my background, selected work and an example future service direction. The service descriptions are illustrative; this page is not currently accepting client work." data-de="Dieses Portfolio-Konzept verbindet meinen beruflichen Hintergrund, ausgewählte Arbeit und eine beispielhafte zukünftige Ausrichtung. Die Leistungsbeschreibungen sind illustrativ; derzeit werden über diese Seite keine Aufträge angenommen.">This portfolio concept brings together my background, selected work and an example future service direction. The service descriptions are illustrative; this page is not currently accepting client work.</p>
         </div>
       </div>
     </section>
@@ -631,13 +628,13 @@
     <div class="wrap">
       <div class="footer-row">
         <span class="footer-brand">IMANTAS.</span>
-        <div class="footer-meta"><span data-en="Personal portfolio concept" data-de="Persönliches Portfolio-Konzept">Personal portfolio concept</span><span data-en="Mockup — not a live business" data-de="Mockup – kein aktives Unternehmen">Mockup — not a live business</span></div>
+        <div class="footer-meta"><span data-en="Personal portfolio concept" data-de="Persönliches Portfolio-Konzept">Personal portfolio concept</span><span data-en="Service examples are illustrative" data-de="Leistungsbeispiele sind illustrativ">Service examples are illustrative</span></div>
         <div class="footer-links">
           <a href="/datenschutz.html" data-en="Privacy" data-de="Datenschutz">Privacy</a>
           <a href="https://linkedin.com/in/desrius" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
         </div>
       </div>
-      <div class="footer-bottom">© <span id="year">2026</span> Emilijus Ivaškevičius</div>
+      <div class="footer-bottom">© <span id="year">2026</span> Emilijus Imantas Ivaškevičius</div>
     </div>
   </footer>
 
@@ -648,14 +645,14 @@
     const translations = {
       en: {
         title: "Imantas — Product Engineering Portfolio Concept",
-        description: "A personal portfolio concept showcasing Emilijus Ivaškevičius's product engineering experience. This is a mockup, not a live business offer.",
+        description: "A personal portfolio concept showcasing Emilijus Imantas Ivaškevičius's product engineering experience. This is a mockup, not a live business offer.",
         navLabel: "Main navigation",
         menuLabel: "Open navigation",
         languageLabel: "Switch language to German"
       },
       de: {
         title: "Imantas — Portfolio-Konzept Product Engineering",
-        description: "Ein persönliches Portfolio-Konzept mit Emilijus Ivaškevičius' Erfahrung im Product Engineering. Dies ist ein Mockup, kein aktives Geschäftsangebot.",
+        description: "Ein persönliches Portfolio-Konzept mit Emilijus Imantas Ivaškevičius' Erfahrung im Product Engineering. Dies ist ein Mockup, kein aktives Geschäftsangebot.",
         navLabel: "Hauptnavigation",
         menuLabel: "Navigation öffnen",
         languageLabel: "Switch language to English"
