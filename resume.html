@@ -3,26 +3,24 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#faf6ef">
 <title>Emilijus Imantas Ivaškevičius – Senior Product Engineer</title>
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700&display=swap" rel="stylesheet">
 <style>
   @page { size: A4; margin: 0; }
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
   :root {
-    --mint: #637b5d;
-    --mint-dark: #465b46;
-    --mint-10: rgba(99,123,93,0.10);
-    --dark: #2d3029;
-    --text: #2d3029;
-    --muted: #716e64;
-    --light: #faf6ef;
-    --white: #fffdf8;
-    --border: #e6dfd2;
-    --lime: #ead7aa;
-    --night: #33443b;
-    --serif: Georgia, "Times New Roman", serif;
+    --mint: #1f6250;
+    --mint-dark: #174839;
+    --mint-10: rgba(31,98,80,0.09);
+    --dark: #171c1a;
+    --text: #171c1a;
+    --muted: #5d645f;
+    --light: #f4f1ea;
+    --white: #fffefa;
+    --border: #d8d8ce;
+    --lime: #d7ff5f;
+    --orange: #ff5a36;
   }
 
   body {
@@ -44,7 +42,7 @@
     flex-direction: column;
   }
 
-  @media screen { .page { box-shadow: 0 12px 40px rgba(45,48,41,0.12); margin: 24px auto; } }
+  @media screen { .page { box-shadow: 0 18px 56px rgba(20,33,29,0.18); margin: 16px auto; } }
   @media print { body { background: white; } .todo { background: none !important; outline: none !important; } }
 
   /* Platzhalter – vor dem Versand ausfüllen oder entfernen */
@@ -58,9 +56,9 @@
 
   /* ── HEADER ── */
   .header {
-    background: var(--night);
+    background: #14211d;
     color: var(--white);
-    padding: 24px 36px 20px;
+    padding: 28px 36px 24px;
     position: relative;
   }
 
@@ -68,8 +66,8 @@
     content: '';
     position: absolute;
     bottom: 0; left: 0; right: 0;
-    height: 3px;
-    background: var(--lime);
+    height: 5px;
+    background: linear-gradient(90deg, var(--lime) 0 72%, var(--orange) 72%);
   }
 
   .header-grid {
@@ -80,24 +78,25 @@
   }
 
   .header h1 {
-    font-family: var(--serif);
-    font-size: 24px;
-    font-weight: 400;
-    letter-spacing: -0.6px;
-    margin-bottom: 2px;
+    font-size: 29px;
+    font-weight: 800;
+    letter-spacing: -1.25px;
+    line-height: 1.05;
+    margin-bottom: 7px;
   }
 
   .header .role {
     font-size: 12px;
     color: var(--lime);
-    letter-spacing: 0.3px;
+    font-weight: 650;
+    letter-spacing: 0;
   }
 
   .header .summary {
     font-size: 10.5px;
-    color: var(--white);
-    margin-top: 8px;
-    line-height: 1.5;
+    color: #e2e8e5;
+    margin-top: 11px;
+    line-height: 1.55;
   }
 
   .badges {
@@ -110,10 +109,11 @@
   .badge {
     font-size: 9px;
     font-weight: 500;
-    padding: 4px 9px;
-    border-radius: 4px;
-    background: var(--light);
-    color: var(--dark);
+    padding: 3px 8px;
+    border: 1px solid rgba(255,255,255,0.24);
+    border-radius: 1px;
+    background: transparent;
+    color: var(--white);
   }
 
   .header-right-col {
@@ -126,12 +126,12 @@
   .header-photo { text-align: center; margin-bottom: 4px; }
 
   .header-photo img {
-    width: 88px;
-    height: 88px;
-    border-radius: 50%;
+    width: 92px;
+    height: 106px;
+    border-radius: 0;
     object-fit: cover;
     object-position: center 15%;
-    border: 2px solid rgba(234,215,170,0.65);
+    border: 3px solid var(--lime);
     background: var(--white);
   }
 
@@ -142,7 +142,7 @@
     line-height: 1.45;
   }
 
-  .header-contact a { color: var(--lime); text-decoration: none; }
+  .header-contact a { color: var(--lime); text-decoration: none; font-weight: 650; }
 
   /* ── MAIN ── */
   .main {
@@ -168,9 +168,19 @@
     font-size: 9px;
     font-weight: 600;
     text-transform: uppercase;
-    letter-spacing: 2px;
+    letter-spacing: 1.55px;
     color: var(--mint);
     margin-bottom: 9px;
+  }
+
+  .section-label::before {
+    content: '';
+    display: inline-block;
+    width: 19px;
+    height: 2px;
+    margin-right: 7px;
+    vertical-align: 3px;
+    background: var(--orange);
   }
 
   /* ── TIMELINE ── */
@@ -187,8 +197,8 @@
     position: absolute;
     left: 0; top: 5px;
     width: 6px; height: 6px;
-    border-radius: 50%;
-    background: var(--mint);
+    border-radius: 0;
+    background: var(--orange);
   }
 
   .timeline li::after {
@@ -212,8 +222,8 @@
   .ms-card {
     flex: 1;
     padding: 6px 10px;
-    border-radius: 5px;
-    border-left: 3px solid var(--mint);
+    border-radius: 0;
+    border-left: 3px solid var(--orange);
     background: var(--mint-10);
   }
 
@@ -236,7 +246,7 @@
 
   .cert-tag.primary {
     background: var(--mint-10);
-    border-color: rgba(99,123,93,0.3);
+    border-color: rgba(78,208,176,0.3);
     color: var(--mint-dark);
     font-weight: 600;
   }
@@ -277,9 +287,9 @@
 
   .kpi {
     padding: 7px 8px;
-    border-radius: 5px;
+    border-radius: 0;
     background: var(--mint-10);
-    border-left: 3px solid var(--mint);
+    border-left: 3px solid var(--orange);
   }
 
   .kpi-value { font-size: 15px; font-weight: 700; color: var(--dark); line-height: 1.2; }
@@ -288,7 +298,7 @@
   /* ── PROJECTS ── */
   .proj {
     padding: 11px 0;
-    border-bottom: 1px solid var(--light);
+    border-bottom: 1px solid var(--border);
   }
 
   .proj:first-child { padding-top: 0; }
@@ -317,7 +327,8 @@
   .fit-card {
     padding: 8px 10px;
     border: 1px solid var(--border);
-    border-radius: 5px;
+    border-radius: 0;
+    border-top: 3px solid var(--mint);
   }
 
   .fit-card-title { font-size: 9.5px; font-weight: 600; color: var(--dark); }
@@ -333,7 +344,7 @@
     gap: 12px;
     font-size: 8.5px;
     color: var(--muted);
-    border-top: 3px solid var(--lime);
+    border-top: 5px solid var(--lime);
   }
 
   .footer-tags { display: flex; gap: 3px; flex-wrap: nowrap; justify-content: flex-end; }
@@ -361,8 +372,8 @@
   }
 
   .language-switch button[aria-pressed="true"] {
-    background: var(--night);
-    border-color: var(--night);
+    background: var(--dark);
+    border-color: var(--dark);
     color: var(--white);
   }
 
@@ -443,7 +454,10 @@
       <div class="header-right-col">
         <div class="header-photo"><img src="profile-photo.png" alt="Profilfoto von Emilijus Imantas Ivaškevičius" data-i18n-alt="photoAlt"></div>
         <div class="header-contact">
-          <a href="https://linkedin.com/in/desrius" target="_blank" rel="noopener noreferrer" data-i18n="linkedin">linkedin.com/in/desrius</a>
+          <a href="mailto:[REDACTED_EMAIL]">[REDACTED_EMAIL]</a><br>
+          <a href="tel:[REDACTED_PHONE]">+49 15782 7777 88</a><br>
+          <a href="http://linkedin.com/in/desrius" data-i18n="linkedin">linkedin.com/in/desrius</a><br>
+          [REDACTED_LOCATION] · Deutschland
         </div>
       </div>
     </div>

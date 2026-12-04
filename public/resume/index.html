@@ -3,27 +3,71 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#14211d">
+<meta name="description" content="Resume of Emilijus Imantas Ivaškevičius, Senior Product Engineer specializing in React, TypeScript, React Native and product architecture.">
+<meta name="author" content="Emilijus Imantas Ivaškevičius">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Emilijus Imantas Ivaškevičius — Resume">
+<meta property="og:description" content="Senior Product Engineer with experience in React, TypeScript, React Native, product architecture and technical leadership.">
+<meta property="og:url" content="https://www.imantas.de/resume/">
+<meta property="og:image" content="https://www.imantas.de/profile-photo.png">
+<meta property="profile:first_name" content="Emilijus Imantas">
+<meta property="profile:last_name" content="Ivaškevičius">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Emilijus Imantas Ivaškevičius — Resume">
+<meta name="twitter:description" content="Senior Product Engineer building fast, reliable digital products and the systems behind them.">
+<meta name="twitter:image" content="https://www.imantas.de/profile-photo.png">
+<link rel="canonical" href="https://www.imantas.de/resume/">
+<link rel="alternate" hreflang="de" href="https://www.imantas.de/resume/?lang=de">
+<link rel="alternate" hreflang="en" href="https://www.imantas.de/resume/?lang=en">
+<link rel="alternate" hreflang="x-default" href="https://www.imantas.de/resume/">
 <title>Emilijus Imantas Ivaškevičius – Senior Product Engineer</title>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700&display=swap" rel="stylesheet">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "url": "https://www.imantas.de/resume/",
+  "name": "Emilijus Imantas Ivaškevičius — Resume",
+  "mainEntity": {
+    "@type": "Person",
+    "name": "Emilijus Imantas Ivaškevičius",
+    "alternateName": "Imantas Ivaškevičius",
+    "url": "https://www.imantas.de/",
+    "image": "https://www.imantas.de/profile-photo.png",
+    "jobTitle": "Senior Product Engineer",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "HagerEnergy GmbH"
+    },
+    "sameAs": ["https://linkedin.com/in/desrius"],
+    "knowsAbout": ["React", "TypeScript", "React Native", "Frontend architecture", "Product engineering", "Developer experience"]
+  }
+}
+</script>
 <style>
   @page { size: A4; margin: 0; }
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
   :root {
-    --mint: #4ED0B0;
-    --mint-dark: #1a8a6e;
-    --mint-10: rgba(78,208,176,0.10);
-    --dark: #222222;
-    --text: #393939;
-    --muted: #6b6b6b;
-    --light: #F2F2F2;
-    --white: #FFFFFF;
-    --border: #E8E8E8;
+    --mint: #1f6250;
+    --mint-dark: #174839;
+    --mint-10: rgba(31,98,80,0.09);
+    --dark: #171c1a;
+    --text: #171c1a;
+    --muted: #5d645f;
+    --light: #f4f1ea;
+    --white: #fffefa;
+    --border: #d8d8ce;
+    --lime: #d7ff5f;
+    --orange: #ff5a36;
+    --night: #14211d;
   }
 
   body {
-    font-family: 'DM Sans', sans-serif;
-    background: #f0f0f0;
+    font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background: var(--light);
     color: var(--text);
     line-height: 1.5;
     -webkit-font-smoothing: antialiased;
@@ -40,7 +84,7 @@
     flex-direction: column;
   }
 
-  @media screen { .page { box-shadow: 0 2px 30px rgba(0,0,0,0.08); margin: 16px auto; } }
+  @media screen { .page {   box-shadow: 0 18px 56px rgba(20,33,29,0.18); margin: 24px auto; } }
   @media print { body { background: white; } .todo { background: none !important; outline: none !important; } }
 
   /* Platzhalter – vor dem Versand ausfüllen oder entfernen */
@@ -54,9 +98,9 @@
 
   /* ── HEADER ── */
   .header {
-    background: #26343a;
+    background: var(--night);
     color: var(--white);
-    padding: 24px 36px 20px;
+    padding: 28px 36px 24px;
     position: relative;
   }
 
@@ -64,8 +108,8 @@
     content: '';
     position: absolute;
     bottom: 0; left: 0; right: 0;
-    height: 3px;
-    background: var(--mint);
+    height: 5px;
+    background: linear-gradient(90deg, var(--lime) 0 72%, var(--orange) 72%);
   }
 
   .header-grid {
@@ -76,23 +120,27 @@
   }
 
   .header h1 {
-    font-size: 24px;
-    font-weight: 700;
-    letter-spacing: -0.3px;
-    margin-bottom: 2px;
+    font-family: inherit;
+    font-size: 29px;
+    font-weight: 800;
+    letter-spacing: -1.25px;
+    line-height: 1.05;
+    margin-bottom: 7px;
   }
 
   .header .role {
     font-size: 12px;
-    color: var(--mint);
-    letter-spacing: 0.3px;
+    color: var(--lime);
+    font-weight: 650;
+    letter-spacing: 0;
   }
 
   .header .summary {
     font-size: 10.5px;
-    color: var(--white);
-    margin-top: 8px;
-    line-height: 1.5;
+    color: #e2e8e5;
+    max-width: 500px;
+    margin-top: 11px;
+    line-height: 1.55;
   }
 
   .badges {
@@ -105,10 +153,11 @@
   .badge {
     font-size: 9px;
     font-weight: 500;
-    padding: 4px 9px;
-    border-radius: 4px;
-    background: var(--light);
-    color: var(--dark);
+    padding: 3px 8px;
+    border: 1px solid rgba(255,255,255,0.24);
+    border-radius: 1px;
+    background: transparent;
+    color: var(--white);
   }
 
   .header-right-col {
@@ -121,12 +170,12 @@
   .header-photo { text-align: center; margin-bottom: 4px; }
 
   .header-photo img {
-    width: 88px;
-    height: 88px;
-    border-radius: 50%;
+    width: 92px;
+    height: 106px;
+    border-radius: 0;
     object-fit: cover;
     object-position: center 15%;
-    border: 2px solid rgba(78,208,176,0.4);
+    border: 3px solid var(--lime);
     background: var(--white);
   }
 
@@ -137,7 +186,7 @@
     line-height: 1.45;
   }
 
-  .header-contact a { color: var(--mint); text-decoration: none; }
+  .header-contact a { color: var(--lime); text-decoration: none; font-weight: 650; }
 
   /* ── MAIN ── */
   .main {
@@ -163,9 +212,19 @@
     font-size: 9px;
     font-weight: 600;
     text-transform: uppercase;
-    letter-spacing: 2px;
+    letter-spacing: 1.55px;
     color: var(--mint);
-    margin-bottom: 9px;
+    margin-bottom: 10px;
+  }
+
+  .section-label::before {
+    content: '';
+    display: inline-block;
+    width: 19px;
+    height: 2px;
+    margin-right: 7px;
+    vertical-align: 3px;
+    background: var(--orange);
   }
 
   /* ── TIMELINE ── */
@@ -182,8 +241,8 @@
     position: absolute;
     left: 0; top: 5px;
     width: 6px; height: 6px;
-    border-radius: 50%;
-    background: var(--mint);
+    border-radius: 0;
+    background: var(--orange);
   }
 
   .timeline li::after {
@@ -207,8 +266,8 @@
   .ms-card {
     flex: 1;
     padding: 6px 10px;
-    border-radius: 5px;
-    border-left: 3px solid var(--mint);
+    border-radius: 0;
+    border-left: 3px solid var(--orange);
     background: var(--mint-10);
   }
 
@@ -231,7 +290,7 @@
 
   .cert-tag.primary {
     background: var(--mint-10);
-    border-color: rgba(78,208,176,0.3);
+    border-color: rgba(99,123,93,0.3);
     color: var(--mint-dark);
     font-weight: 600;
   }
@@ -272,9 +331,9 @@
 
   .kpi {
     padding: 7px 8px;
-    border-radius: 5px;
+    border-radius: 0;
     background: var(--mint-10);
-    border-left: 3px solid var(--mint);
+    border-left: 3px solid var(--orange);
   }
 
   .kpi-value { font-size: 15px; font-weight: 700; color: var(--dark); line-height: 1.2; }
@@ -283,7 +342,7 @@
   /* ── PROJECTS ── */
   .proj {
     padding: 11px 0;
-    border-bottom: 1px solid var(--light);
+    border-bottom: 1px solid var(--border);
   }
 
   .proj:first-child { padding-top: 0; }
@@ -312,7 +371,8 @@
   .fit-card {
     padding: 8px 10px;
     border: 1px solid var(--border);
-    border-radius: 5px;
+    border-radius: 0;
+    border-top: 3px solid var(--mint);
   }
 
   .fit-card-title { font-size: 9.5px; font-weight: 600; color: var(--dark); }
@@ -328,7 +388,7 @@
     gap: 12px;
     font-size: 8.5px;
     color: var(--muted);
-    border-top: 3px solid var(--mint);
+    border-top: 5px solid var(--lime);
   }
 
   .footer-tags { display: flex; gap: 3px; flex-wrap: nowrap; justify-content: flex-end; }
@@ -356,8 +416,8 @@
   }
 
   .language-switch button[aria-pressed="true"] {
-    background: var(--dark);
-    border-color: var(--dark);
+    background: var(--night);
+    border-color: var(--night);
     color: var(--white);
   }
 
@@ -436,12 +496,9 @@
         </div>
       </div>
       <div class="header-right-col">
-        <div class="header-photo"><img src="profile-photo.png" alt="Profilfoto von Emilijus Imantas Ivaškevičius" data-i18n-alt="photoAlt"></div>
+        <div class="header-photo"><img src="/profile-photo.png" alt="Profilfoto von Emilijus Imantas Ivaškevičius" data-i18n-alt="photoAlt"></div>
         <div class="header-contact">
-          <a href="mailto:[REDACTED_EMAIL]">[REDACTED_EMAIL]</a><br>
-          <a href="tel:[REDACTED_PHONE]">+49 15782 7777 88</a><br>
-          <a href="http://linkedin.com/in/desrius" data-i18n="linkedin">linkedin.com/in/desrius</a><br>
-          [REDACTED_LOCATION] · Deutschland
+          <a href="https://linkedin.com/in/desrius" target="_blank" rel="noopener noreferrer" data-i18n="linkedin">linkedin.com/in/desrius</a>
         </div>
       </div>
     </div>
@@ -662,6 +719,14 @@
     const copy = translations[language];
     document.documentElement.lang = language;
     document.title = copy.pageTitle;
+    const query = new URLSearchParams(location.search);
+    if (language === 'en') {
+      query.set('lang', 'en');
+    } else {
+      query.delete('lang');
+    }
+    const nextQuery = query.toString();
+    history.replaceState(null, '', `${location.pathname}${nextQuery ? `?${nextQuery}` : ''}${location.hash}`);
     document.querySelectorAll('[data-i18n]').forEach((element) => {
       element.textContent = copy[element.dataset.i18n];
     });
@@ -676,7 +741,7 @@
   document.querySelectorAll('[data-locale]').forEach((button) => {
     button.addEventListener('click', () => setLanguage(button.dataset.locale));
   });
-  setLanguage('de');
+  setLanguage(new URLSearchParams(location.search).get('lang') === 'en' ? 'en' : 'de');
 </script>
 </body>
 </html>
