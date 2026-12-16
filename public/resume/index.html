@@ -73,6 +73,24 @@
     -webkit-font-smoothing: antialiased;
   }
 
+  .resume-nav {
+    width: min(210mm, calc(100% - 32px));
+    margin: 18px auto 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    font-size: 12px;
+    font-weight: 600;
+  }
+
+  .resume-nav a {
+    color: var(--mint-dark);
+    text-decoration: none;
+  }
+
+  .resume-nav a:hover { text-decoration: underline; text-underline-offset: 3px; }
+
   .page {
     width: 210mm;
     height: 297mm;
@@ -85,7 +103,7 @@
   }
 
   @media screen { .page {   box-shadow: 0 18px 56px rgba(20,33,29,0.18); margin: 24px auto; } }
-  @media print { body { background: white; } .todo { background: none !important; outline: none !important; } }
+  @media print { body { background: white; } .resume-nav { display: none; } .todo { background: none !important; outline: none !important; } }
 
   /* Platzhalter – vor dem Versand ausfüllen oder entfernen */
   .todo {
@@ -477,6 +495,10 @@
 
 </head>
 <body>
+<nav class="resume-nav" aria-label="Resume navigation">
+  <a href="/" data-i18n="portfolioLink">← Portfolio</a>
+  <a href="https://home.imantas.de" data-i18n="homeLink">Imantas home ↗</a>
+</nav>
 <div class="page">
   <div class="header">
     <div class="header-grid">
@@ -646,6 +668,8 @@
   const translations = {
     de: {
       pageTitle: 'Emilijus Imantas Ivaškevičius – Senior Product Engineer',
+      portfolioLink: '← Portfolio',
+      homeLink: 'Imantas-Startseite ↗',
       role: 'Senior Product Engineer',
       summary: 'Ich bringe Produktideen als Web- und Mobile-Features in den produktiven Einsatz – von Energiemanagement und E-Mobilität bis zu datenintensiven Dashboards. Dabei verbinde ich Produktorientierung mit messbarer Performance und technischem Ownership.',
       degreeBadge: 'B.Sc. Informatik', linkedin: 'linkedin.com/in/desrius', photoAlt: 'Profilfoto von Emilijus Imantas Ivaškevičius', career: 'Beruflicher Werdegang', today: 'heute',
@@ -680,6 +704,8 @@
     },
     en: {
       pageTitle: 'Emilijus Imantas Ivaškevičius – Senior Product Engineer',
+      portfolioLink: '← Portfolio',
+      homeLink: 'Imantas home ↗',
       role: 'Senior Product Engineer',
       summary: 'I take product ideas from initial implementation to production across web and mobile—from energy management and e-mobility to data-intensive dashboards. I combine product thinking with measurable performance gains and strong technical ownership.',
       degreeBadge: 'B.Sc. Computer Science', linkedin: 'linkedin.com/in/desrius', photoAlt: 'Profile photo of Emilijus Imantas Ivaškevičius', career: 'Professional experience', today: 'present',
