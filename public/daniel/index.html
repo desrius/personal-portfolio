@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0b0b">
+  <meta name="description" content="Daniel Pfaffengut — Product Owner im Umfeld von HagerEnergy und E3/DC.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Daniel Pfaffengut — Product Owner">
+  <meta property="og:description" content="Produktverantwortung, Energie-IT und klare Zusammenarbeit.">
+  <meta property="og:url" content="https://www.imantas.de/daniel/">
+  <meta property="og:image" content="https://www.imantas.de/daniel-photo.jpg">
+  <meta property="og:image:alt" content="Porträt von Daniel Pfaffengut">
+  <link rel="canonical" href="https://www.imantas.de/daniel/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <title>Daniel Pfaffengut — Product Owner</title>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "url": "https://www.imantas.de/daniel/",
+    "name": "Daniel Pfaffengut — Product Owner",
+    "mainEntity": {
+      "@type": "Person",
+      "name": "Daniel Pfaffengut",
+      "image": "https://www.imantas.de/daniel-photo.jpg",
+      "jobTitle": "Product Owner",
+      "worksFor": { "@type": "Organization", "name": "HagerEnergy GmbH" },
+      "workLocation": "Osnabrück, Deutschland"
+    }
+  }
+  </script>
+  <style>
+    :root {
+      color-scheme: dark;
+      --black: #090909;
+      --ink: #141414;
+      --panel: #1b1b19;
+      --yellow: #f2e500;
+      --yellow-soft: #fff56a;
+      --white: #f8f7f1;
+      --grey: #a9aaa5;
+      --line: rgb(255 255 255 / 16%);
+      --max: 1180px;
+      --sans: Inter, "Arial Narrow", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html { overflow-x: hidden; scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      overflow-x: clip;
+      background: var(--black);
+      color: var(--white);
+      font: 16px/1.6 var(--sans);
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; }
+    a:focus-visible { outline: 3px solid var(--yellow); outline-offset: 4px; }
+    .wrap { width: min(var(--max), calc(100% - 64px)); margin-inline: auto; }
+    .skip { position: absolute; top: 8px; left: 8px; z-index: 20; padding: 8px 12px; background: var(--yellow); color: var(--black); transform: translateY(-160%); }
+    .skip:focus { transform: translateY(0); }
+    .topbar { position: sticky; top: 0; z-index: 10; border-bottom: 1px solid var(--line); background: rgb(9 9 9 / 93%); backdrop-filter: blur(14px); }
+    .nav { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .brand { display: inline-flex; align-items: center; gap: 12px; font-size: 14px; font-weight: 850; letter-spacing: .12em; text-decoration: none; }
+    .brand-mark { display: grid; width: 32px; height: 32px; place-items: center; background: var(--yellow); color: var(--black); font-size: 13px; letter-spacing: -.06em; }
+    .nav-links { display: flex; align-items: center; gap: 25px; }
+    .nav-links a { color: #d0d0ca; font-size: 13px; font-weight: 650; text-decoration: none; }
+    .nav-links a:hover { color: var(--yellow); }
+    .hero {
+      position: relative;
+      min-height: 690px;
+      overflow: hidden;
+      border-bottom: 7px solid var(--yellow);
+      background:
+        linear-gradient(115deg, transparent 0 62%, rgb(242 229 0 / 9%) 62% 63%, transparent 63% 68%, rgb(242 229 0 / 5%) 68% 69%, transparent 69%),
+        radial-gradient(circle at 83% 20%, rgb(242 229 0 / 13%), transparent 25%),
+        var(--black);
+    }
+    .hero::before { position: absolute; top: 0; right: 0; width: 31%; height: 100%; border-left: 1px solid rgb(242 229 0 / 25%); background: repeating-linear-gradient(135deg, transparent 0 34px, rgb(242 229 0 / 4%) 34px 35px); content: ""; }
+    .hero-grid { position: relative; z-index: 1; display: grid; grid-template-columns: 1.25fr .75fr; align-items: center; gap: 70px; min-height: 690px; padding-block: 72px; }
+    .kicker { display: flex; align-items: center; gap: 12px; margin: 0 0 28px; color: var(--yellow); font-size: 11px; font-weight: 800; letter-spacing: .18em; text-transform: uppercase; }
+    .kicker::before { width: 38px; height: 3px; background: currentColor; content: ""; }
+    h1, h2, h3, p { margin-top: 0; }
+    h1 { margin-bottom: 25px; max-width: 780px; font-size: clamp(58px, 8vw, 105px); font-weight: 900; letter-spacing: -.07em; line-height: .88; text-transform: uppercase; }
+    h1 span { display: block; color: var(--yellow); }
+    .intro { max-width: 670px; margin-bottom: 32px; color: #c7c7c1; font-size: clamp(17px, 2vw, 21px); }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .button { display: inline-flex; min-height: 50px; align-items: center; justify-content: center; gap: 12px; padding: 12px 20px; border: 1px solid var(--yellow); background: var(--yellow); color: var(--black); font-size: 13px; font-weight: 800; text-decoration: none; text-transform: uppercase; }
+    .button:hover { background: var(--yellow-soft); }
+    .button.secondary { background: transparent; color: var(--white); border-color: var(--line); }
+    .button.secondary:hover { border-color: var(--white); }
+    .monogram-card { position: relative; display: grid; aspect-ratio: .82; align-items: end; padding: 30px; overflow: hidden; border: 1px solid var(--line); background: var(--panel); box-shadow: 18px 18px 0 var(--yellow); }
+    .monogram-card::before { position: absolute; inset: -25% 42% -25% -5%; background: var(--yellow); transform: skewX(-18deg); content: ""; }
+    .portrait { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: grayscale(1) contrast(1.08); }
+    .portrait-overlay { position: absolute; inset: 0; background: linear-gradient(180deg, transparent 42%, rgb(0 0 0 / 92%) 100%); }
+    .card-caption { position: relative; z-index: 1; padding: 18px 0 0 37%; border-top: 1px solid rgb(255 255 255 / 38%); }
+    .card-caption strong { display: block; font-size: 17px; text-transform: uppercase; }
+    .card-caption span { color: var(--grey); font-size: 12px; }
+    .proof { border-bottom: 1px solid var(--line); background: var(--yellow); color: var(--black); }
+    .proof-grid { display: grid; grid-template-columns: repeat(3, 1fr); }
+    .proof-item { padding: 27px 30px 27px 0; }
+    .proof-item + .proof-item { padding-left: 30px; border-left: 1px solid rgb(0 0 0 / 25%); }
+    .proof-item strong { display: block; font-size: clamp(25px, 3vw, 39px); font-weight: 900; letter-spacing: -.04em; line-height: 1; }
+    .proof-item span { display: block; margin-top: 8px; font-size: 12px; font-weight: 650; }
+    .section { padding: 96px 0; }
+    .section-head { display: grid; grid-template-columns: .8fr 1.2fr; gap: 70px; align-items: end; margin-bottom: 48px; }
+    .section-index { color: var(--yellow); font-size: 12px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; }
+    h2 { margin-bottom: 0; font-size: clamp(38px, 5.5vw, 68px); font-weight: 900; letter-spacing: -.055em; line-height: .98; text-transform: uppercase; }
+    .role-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+    .role { min-height: 250px; padding: 29px; }
+    .role + .role { border-left: 1px solid var(--line); }
+    .role-number { color: var(--yellow); font-size: 11px; font-weight: 800; }
+    .role h3 { margin: 45px 0 12px; font-size: 22px; text-transform: uppercase; }
+    .role p { margin-bottom: 0; color: var(--grey); font-size: 14px; }
+    .experience { background: var(--white); color: var(--black); }
+    .experience .section-index { color: #6b6200; }
+    .timeline { border-top: 2px solid var(--black); }
+    .timeline-row { display: grid; grid-template-columns: 190px 1fr 1.3fr; gap: 38px; padding: 27px 0; border-bottom: 1px solid #c8c7bf; }
+    .date { font-size: 12px; font-weight: 800; }
+    .timeline-row h3 { margin-bottom: 5px; font-size: 19px; }
+    .company { color: #5f605b; font-size: 13px; }
+    .description { color: #4f504b; font-size: 13px; }
+    .statement { position: relative; overflow: hidden; padding: 85px 0; background: var(--yellow); color: var(--black); }
+    .statement::after { position: absolute; right: -5%; bottom: -80px; color: rgb(0 0 0 / 8%); font-size: 300px; font-weight: 950; line-height: .8; content: "DP"; }
+    .statement p { position: relative; z-index: 1; max-width: 900px; margin-bottom: 0; font-size: clamp(34px, 5vw, 64px); font-weight: 900; letter-spacing: -.055em; line-height: 1.02; text-transform: uppercase; }
+    .source-note { padding: 30px 0; border-top: 1px solid var(--line); color: var(--grey); font-size: 11px; }
+    .source-note a { color: var(--white); }
+    footer { padding: 25px 0; border-top: 1px solid var(--line); color: var(--grey); font-size: 11px; }
+    .footer-row { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+    footer a { color: var(--white); text-decoration: none; }
+    @media (max-width: 850px) {
+      .wrap { width: min(var(--max), calc(100% - 36px)); }
+      .nav { align-items: flex-start; padding-block: 18px; }
+      .nav-links { gap: 14px; flex-wrap: wrap; justify-content: flex-end; }
+      .hero-grid { grid-template-columns: 1fr; gap: 52px; }
+      .hero::before { width: 48%; opacity: .4; }
+      .monogram-card { max-width: 430px; margin-left: auto; margin-right: 18px; }
+      .proof-grid, .role-grid, .section-head { grid-template-columns: 1fr; }
+      .proof-item + .proof-item { padding-left: 0; border-top: 1px solid rgb(0 0 0 / 25%); border-left: 0; }
+      .role + .role { border-top: 1px solid var(--line); border-left: 0; }
+      .section-head { gap: 18px; }
+      .timeline-row { grid-template-columns: 1fr; gap: 8px; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Zum Inhalt springen</a>
+  <header class="topbar">
+    <nav class="nav wrap" aria-label="Hauptnavigation">
+      <a class="brand" href="/"><span class="brand-mark">DP</span> DANIEL PFAFFENGUT</a>
+      <div class="nav-links">
+        <a href="#profil">Profil</a>
+        <a href="#erfahrung">Erfahrung</a>
+        <a href="/daniel/resume/">Lebenslauf</a>
+        <a href="/">Imantas ↗</a>
+      </div>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="hero">
+      <div class="hero-grid wrap">
+        <div>
+          <p class="kicker">Product Owner · Osnabrück</p>
+          <h1>Produkt klar.<span>Im Ziel.</span></h1>
+          <p class="intro">Daniel Pfaffengut verantwortet seit April 2022 Produkte bei HagerEnergy GmbH — im Umfeld von E3/DC, digitaler Energietechnik und moderner Hausenergienutzung.</p>
+          <div class="hero-actions">
+            <a class="button" href="/daniel/resume/">Lebenslauf ansehen <span aria-hidden="true">↗</span></a>
+            <a class="button secondary" href="#erfahrung">Erfahrung entdecken <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+        <div class="monogram-card" aria-label="Daniel Pfaffengut, Product Owner">
+          <img class="portrait" src="/daniel-photo.jpg" alt="Porträt von Daniel Pfaffengut" width="1024" height="1024" fetchpriority="high">
+          <div class="portrait-overlay" aria-hidden="true"></div>
+          <div class="card-caption">
+            <strong>Daniel Pfaffengut</strong>
+            <span>Product Owner · HagerEnergy GmbH</span>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="proof" aria-label="Profil auf einen Blick">
+      <div class="proof-grid wrap">
+        <div class="proof-item"><strong>Seit 2022</strong><span>Product Owner bei HagerEnergy GmbH</span></div>
+        <div class="proof-item"><strong>Energie</strong><span>Produkte im E3/DC-Umfeld</span></div>
+        <div class="proof-item"><strong>Fokus</strong><span>Klare Prioritäten und Produktverantwortung</span></div>
+      </div>
+    </section>
+    <section class="section" id="profil">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="section-index">01 — Profil</div>
+          <h2>Business-Fokus mit praktischer Stärke.</h2>
+        </div>
+        <div class="role-grid">
+          <article class="role">
+            <div class="role-number">01</div>
+            <h3>Produktdenken</h3>
+            <p>Product Ownership im Umfeld intelligenter Energieprodukte — mit dem Blick auf Nutzen, Prioritäten und Umsetzung.</p>
+          </article>
+          <article class="role">
+            <div class="role-number">02</div>
+            <h3>Verantwortung</h3>
+            <p>Ein belastbarer Hintergrund im Rettungsdienst ergänzt die heutige Arbeit durch Ruhe, Verantwortungsbewusstsein und Entscheiderstärke.</p>
+          </article>
+          <article class="role">
+            <div class="role-number">03</div>
+            <h3>Zusammenarbeit</h3>
+            <p>Produkte werden im Zusammenspiel von Fachlichkeit, Entwicklung und Geschäftszielen vorangebracht — mit verständlichen Entscheidungen.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="section experience" id="erfahrung">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="section-index">02 — Erfahrung</div>
+          <h2>Vom Einsatz für Menschen zur Arbeit an Produkten.</h2>
+        </div>
+        <div class="timeline">
+          <article class="timeline-row">
+            <div class="date">04/2022 — HEUTE</div>
+            <div><h3>Product Owner</h3><div class="company">HagerEnergy GmbH · Osnabrück</div></div>
+            <div class="description">Produktverantwortung im Umfeld von HagerEnergy und E3/DC.</div>
+          </article>
+          <article class="timeline-row">
+            <div class="date">08/2021 — 03/2022</div>
+            <div><h3>Rettungssanitäter</h3><div class="company">DRK Rettungsdienst und Krankentransport</div></div>
+            <div class="description">Landkreis Osnabrück.</div>
+          </article>
+          <article class="timeline-row">
+            <div class="date">02/2021 — 07/2021</div>
+            <div><h3>Rettungssanitäter</h3><div class="company">ASB-Landesverband Niedersachsen</div></div>
+            <div class="description">Operativer Rettungsdienst.</div>
+          </article>
+          <article class="timeline-row">
+            <div class="date">11/2020 — 02/2021</div>
+            <div><h3>Ausbildung zum Rettungssanitäter</h3><div class="company">Malteser Schulungszentrum Nellinghof</div></div>
+            <div class="description">Fachliche Qualifizierung für den Rettungsdienst.</div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="statement">
+      <div class="wrap"><p>Klare Ziele. Starke Zusammenarbeit. Produkte, die vorankommen.</p></div>
+    </section>
+    <div class="source-note">
+      <div class="wrap">Berufliche Eckdaten basieren auf öffentlich zugänglichen Profilangaben. Verifiziert bei <a href="https://www.xing.com/profile/Daniel_Pfaffengut2" target="_blank" rel="noopener noreferrer">XING ↗</a>. Ein eindeutig zuordenbares LinkedIn-Profil war öffentlich nicht verifizierbar.</div>
+    </div>
+  </main>
+  <footer>
+    <div class="footer-row wrap">
+      <span>© <span id="year">2026</span> Daniel Pfaffengut · Profilkonzept</span>
+      <span><a href="/">Imantas</a> · <a href="/datenschutz.html">Datenschutz</a> · <a href="/daniel/resume/">Lebenslauf</a></span>
+    </div>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
